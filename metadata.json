@@ -1,0 +1,6 @@
+{
+  "name": "Bassajja Karim Foundation",
+  "description": "The official digital platform of the Bassajja Karim Foundation. Empowering future minds with digital literacy, 'The Clarity You Deserve' podcast, community aid, and a Mindset Catalyst AI coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
